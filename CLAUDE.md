@@ -23,7 +23,7 @@ Instagram: @caribbeanpropertyinvesting (Windsor.ai connector `instagram`, accoun
 3. **Render**: `python3 -I tools/build_tiles.py editions/DATE.json` (fails if text overflows: shorten and rerun).
    Then `python3 -I tools/build_site.py --preview DATE`. Look at 00_lead.jpg and one story tile.
 4. **Approval gate**: until `approval_mode` in config.json is "auto", do NOT post. Commit & push the
-   edition and tiles (status pending_approval), send Anselm the tiles + caption + preview, and stop.
+   edition and tiles (status pending_approval), send Anselm the review link https://cpiwire.github.io/Wire/preview.html (tiles are viewable there and at tiles/DATE/) plus the caption, and stop. Do not attach files.
    When he approves: set status "published", rebuild site, push, then post to Instagram.
 5. **Publish**: set status "published", run build_site.py, `git add -A && git commit && git push`.
    Wait until https://cpiwire.github.io/Wire/tiles/DATE/00_lead.jpg returns 200 (Pages deploy ~1–2 min).

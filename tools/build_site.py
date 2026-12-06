@@ -111,7 +111,10 @@ def main():
     if "--preview" in sys.argv:
         d = sys.argv[sys.argv.index("--preview") + 1]
         x = next(y for y in eds if y["date"] == d)
-        open(os.path.join(ROOT, "preview.html"), "w").write(render(x, [x] + pub, "", " (preview)"))
+        tiles = sorted(os.listdir(os.path.join(ROOT, "tiles", d)))
+        strip = "<h3>Instagram tiles (review)</h3><div style='display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px'>" + "".join(f"<a href='tiles/{d}/{t}' target='_blank'><img src='tiles/{d}/{t}' style='width:100%;border-radius:6px;display:block' alt=''></a>" for t in tiles if t.endswith('.jpg')) + "</div>"
+        page = render(x, [x] + pub, "", " (preview)").replace("<h3>Past editions</h3>", strip + "<h3>Past editions</h3>")
+        open(os.path.join(ROOT, "preview.html"), "w").write(page)
     print("site ok:", len(pub), "published")
 
 if __name__ == "__main__":
