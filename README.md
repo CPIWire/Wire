@@ -1,2 +1,4 @@
-# Wire
-The Caribbean's first real estate news repository and authoritative source of actionable real estate intelligence
+# CPI Wire
+Caribbean property intelligence from Caribbean Property Investing. New editions every Monday and Thursday.
+
+Live: https://cpiwire.github.io/Wire/ · Instagram: @caribbeanpropertyinvesting
