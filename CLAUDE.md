@@ -8,6 +8,8 @@ Live site: https://cpiwire.github.io/Wire/ (embedded at caribbeanpropertyinvesti
 Instagram: @caribbeanpropertyinvesting (Windsor.ai connector `instagram`, account id 17841412710010648)
 
 ## Producing an edition
+0. If `editions/DATE.json` already exists for today, do not research a new one. If its status is
+   "pending_approval", send it to Anselm for approval (step 4); if "published", only make sure it was posted.
 1. **Research** (WebSearch, mode extended): Caribbean property news from the last 4–7 days. Priorities:
    Saint Lucia first, then OECS/CBI policy, rates & financing, development, housing, market data.
    Never repeat a story from an earlier edition (check editions/*.json). Verify every figure in the source.
