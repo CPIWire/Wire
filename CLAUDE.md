@@ -9,7 +9,7 @@ Instagram: @caribbeanpropertyinvesting (Windsor.ai connector `instagram`, accoun
 
 ## Producing an edition
 0. If `editions/DATE.json` already exists for today, do not research a new one. If its status is
-   "pending_approval", send it to Anselm for approval (step 4); if "published", only make sure it was posted.
+   "pending_approval", send it to Anselm for approval (step 4); if "published" and it has no "instagram_media_id", post it to Instagram (step 6); if it has one, do nothing.
 1. **Research** (WebSearch, mode extended): Caribbean property news from the last 4–7 days. Priorities:
    Saint Lucia first, then OECS/CBI policy, rates & financing, development, housing, market data.
    Never repeat a story from an earlier edition (check editions/*.json). Verify every figure in the source.
@@ -30,6 +30,7 @@ Instagram: @caribbeanpropertyinvesting (Windsor.ai connector `instagram`, accoun
 6. **Instagram**: Windsor `execute_action` instagram `create_carousel_post` on account 17841412710010648 with
    image_urls = the edition's tiles in order (https://cpiwire.github.io/Wire/tiles/DATE/NN_*.jpg, max 10),
    caption = edition caption. Do not set is_ai_generated unless Anselm asks.
+   Then save the returned media id as "instagram_media_id" in the edition JSON, commit and push, so it is never posted twice.
 7. **Report**: send Anselm a short summary: lead headline, site link, Instagram post result.
 
 ## Brand rules
