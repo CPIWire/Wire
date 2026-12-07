@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "status": "pending_approval",
+  "status": "published",
   "wire_number": {
     "value": "6.5%",
     "label": "Average share of GDP that citizenship-by-investment revenue brought the Eastern Caribbean CBI states from 2019 to 2023. That is the hole governments must now fill as programmes close.",
@@ -8,7 +8,9 @@
     "url": "https://www.newsminimalist.com/articles/eu-pressures-caribbean-nations-to-end-golden-passport-schemes-three-set-2030-exit-2fcbf552"
   },
   "lead": {
-    "cat": "POLICY", "flag": "KN", "country": "St Kitts & Nevis",
+    "cat": "POLICY",
+    "flag": "KN",
+    "country": "St Kitts & Nevis",
     "head": "St Kitts and Nevis Will End the World's Oldest CBI Programme",
     "body": "Prime Minister Terrance Drew says St Kitts and Nevis will close its Citizenship by Investment programme after talks with the EU, citing the risk of losing correspondent banking. Applications continue under strict vetting while a transition timeline is negotiated; the final deadline has not been set.",
     "take": "CBI-driven resort sales across the region now have a shelf life. Expect a rush of applications before deadlines, then a buyer pool that has to be won on rental yield and lifestyle, not passports.",
@@ -17,7 +19,9 @@
   },
   "stories": [
     {
-      "cat": "POLICY", "flag": "LC", "country": "Saint Lucia",
+      "cat": "POLICY",
+      "flag": "LC",
+      "country": "Saint Lucia",
       "head": "Saint Lucia Offers a 2032 CBI Exit, but Only With EU Support",
       "body": "Deputy Prime Minister Ernest Hilaire says Saint Lucia would end its programme by January 1, 2032 if the EU helps offset lost revenue and assesses the impact on project financing. No deal is final, and the programme remains open to applications.",
       "take": "Saint Lucia is the last island still negotiating. Developers relying on CBI buyers should model a post-2028 market without them.",
@@ -25,7 +29,9 @@
       "url": "https://mylatinlife.com/news/saint-lucia-citizenship-by-investment-2032-eu-deal"
     },
     {
-      "cat": "POLICY", "flag": "CARICOM", "country": "Regional",
+      "cat": "POLICY",
+      "flag": "CARICOM",
+      "country": "Regional",
       "head": "Three CBI States Agree to Wind Down by January 2030",
       "body": "Antigua and Barbuda, St Kitts and Nevis and Dominica have agreed to close their programmes by January 2030 under EU pressure, and Grenada has proposed a similar timetable. The European Commission estimates 107,625 passports have been issued across the five states.",
       "take": "The CBI window is now measured in years. Existing passports stay valid, but the resale market for CBI-approved units will have to find non-CBI buyers.",
@@ -33,7 +39,9 @@
       "url": "https://www.newsminimalist.com/articles/eu-pressures-caribbean-nations-to-end-golden-passport-schemes-three-set-2030-exit-2fcbf552"
     },
     {
-      "cat": "MARKET", "flag": "LC", "country": "Saint Lucia",
+      "cat": "MARKET",
+      "flag": "LC",
+      "country": "Saint Lucia",
       "head": "Nine Saint Lucia Properties Head to Judicial Sale This Month",
       "body": "December's judicial-sale list includes land and a building in Rodney Bay on December 7, with a required bidder deposit of $364,836, plus parcels in Beausejour, Bonne Terre, Morne Fortune and Soufrière. All auctions run at Derek Walcott Square in Castries.",
       "take": "Bidders must bring a deposit of 10% of the outstanding debt; the final price is set on the day. Do title and access checks before the auction, not after.",
@@ -41,7 +49,9 @@
       "url": "https://realtystlucia.com/st-lucia-judicial-sales-december-2026-9-properties-for-auction/"
     },
     {
-      "cat": "MARKET", "flag": "JM", "country": "Jamaica",
+      "cat": "MARKET",
+      "flag": "JM",
+      "country": "Jamaica",
       "head": "Bank of Jamaica Flags a Cooling, Less Affordable Housing Market",
       "body": "The Bank of Jamaica's November assessment points to moderating real estate activity, longer transaction completion periods and rising affordability constraints. The average purchase price has climbed to about J$20 million, roughly 18% above pre-pandemic levels.",
       "take": "Longer closings and stretched buyers favour patient cash investors. Price new projects for local incomes, not just the diaspora.",
@@ -49,7 +59,9 @@
       "url": "https://news.jamaica-homes.com/2026/12/03/jamaicas-housing-market-2026-the-great-disconnect/"
     },
     {
-      "cat": "DEVELOPMENT", "flag": "BS", "country": "Bahamas",
+      "cat": "DEVELOPMENT",
+      "flag": "BS",
+      "country": "Bahamas",
       "head": "Florida Developer Buys a Dorian-Hit Bahamas Resort",
       "body": "A Bahamas resort devastated by Hurricane Dorian more than seven years ago changed hands on November 30. The new owner plans a 154-slip marina village, a restored 18-hole championship golf course and the reopening of two longtime waterfront favourites.",
       "take": "Distressed hospitality assets are trading again. Recovery plays need patient capital and a clear insurance strategy.",
@@ -57,7 +69,9 @@
       "url": "https://www.caribjournal.com/2026/12/02/bahamas-marina-resort-golf/"
     },
     {
-      "cat": "DEVELOPMENT", "flag": "DO", "country": "Dominican Republic",
+      "cat": "DEVELOPMENT",
+      "flag": "DO",
+      "country": "Dominican Republic",
       "head": "Wyndham Grand Brings Branded Residences to Cap Cana",
       "body": "Spain's IDILIQ Group will develop Wyndham Grand Cap Cana, a 118-key resort with 92 fully furnished residences starting at $390,000. The project opens in 2029 inside the 30,000-acre Cap Cana community.",
       "take": "A global brand at under $400K sets a regional price benchmark. Boutique projects compete on value per square foot and yield, not amenities.",
