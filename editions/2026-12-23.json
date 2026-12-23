@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-23",
+  "status": "published",
+  "wire_number": {
+    "value": "$315",
+    "label": "Saint Lucia's average prime home value per square foot, per Savills, against $755 in Barbados and $851 for new-build prime in Saint Lucia.",
+    "src": "Savills, Dec 14",
+    "url": "https://www.savills.co.uk/research_articles/229130/397188-0"
+  },
+  "lead": {
+    "cat": "MARKET",
+    "flag": "LC",
+    "country": "Saint Lucia",
+    "head": "Savills: Saint Lucia Prime Homes Average $315 a Sq Ft",
+    "body": "Savills' 2026/27 Caribbean report puts Saint Lucia's average prime values at $315 a square foot, with new-build prime stock at $851. Barbados prime prices rose 19% in a year to $755, while the eight-island average rose 7.6% over five years.",
+    "take": "Saint Lucia is one of the region's cheapest prime markets, yet new builds cost 2.7 times the average. Check what comparable resales fetch before paying a new-build premium.",
+    "src": "Savills, Dec 14",
+    "url": "https://www.savills.co.uk/research_articles/229130/397188-0"
+  },
+  "stories": [
+    {
+      "cat": "DEVELOPMENT",
+      "flag": "BS",
+      "country": "Bahamas",
+      "head": "Southern Marinas Buys Nassau's Hurricane Hole Marina",
+      "body": "US operator Southern Marinas has bought Hurricane Hole Superyacht Marina on Paradise Island from Sterling Global Financial, its first acquisition outside the US. The price was not disclosed; the marina can take yachts up to 420 feet.",
+      "take": "Institutional capital is betting on Nassau's superyacht trade. Owners of luxury rentals near Paradise Island stand to gain from a better-funded marina.",
+      "src": "The Tribune, Dec 22",
+      "url": "https://www.tribune242.com/business/major-us-marina-owner-acquires-hurricane-hole/article_9854e0be-6ce0-4e00-a690-06b28f1c5101.html"
+    },
+    {
+      "cat": "BANKING",
+      "flag": "TT",
+      "country": "Trinidad & Tobago",
+      "head": "Trinidad Mortgage Benchmark Rises to 3.75%",
+      "body": "The Central Bank of Trinidad and Tobago's Mortgage Market Reference Rate rose 25 basis points to 3.75% in September, from 3.50%. Growth in outstanding residential mortgages slowed to 4.58% a year, from a 7.28% peak in March 2025.",
+      "take": "Loans priced off the benchmark will cost more. Buyers should budget for higher payments and expect slower price growth as lending cools.",
+      "src": "Jamaica Homes News, Dec 21",
+      "url": "https://news.jamaica-homes.com/2026/12/21/trinidad-mortgage-benchmark-375-home-loan-growth-slows-jamaica/"
+    },
+    {
+      "cat": "BANKING",
+      "flag": "BS",
+      "country": "Bahamas",
+      "head": "Bahamas Mortgage Approvals Fall to 45.6%",
+      "body": "A Central Bank of The Bahamas survey found 45.6% of mortgage applications were approved in January to June 2026, down 8.3 points, as applications fell 5.9%. The housing minister blamed consumer debt; Fidelity Bank's chief executive rejected the criticism.",
+      "take": "Fewer local buyers can get financing. Sellers of mid-priced Bahamas homes should expect longer selling times.",
+      "src": "Jamaica Homes News, Dec 21",
+      "url": "https://news.jamaica-homes.com/2026/12/21/consumer-debt-not-low-income-is-blocking-bahamian-mortgages-housing-minister-says-banks-hit-back/"
+    },
+    {
+      "cat": "POLICY",
+      "flag": "KN",
+      "country": "St Kitts & Nevis",
+      "head": "Nevis Weighs a Private Tax-Free Zone of Up to 2,670 Acres",
+      "body": "A draft agreement for Destiny, a privately run zone on south Nevis backed by investor Olivier Janssens, maps up to 2,670 acres, about 12% of the island. The bill has had only a first reading; a petition against it had 6,675 signatures by December 16.",
+      "take": "Nothing is signed yet. Landowners in south Nevis should take legal advice before any offer; the official summary says land deals must be voluntary.",
+      "src": "Jamaica Homes News, Dec 22",
+      "url": "https://news.jamaica-homes.com/2026/12/22/nevis-petition-says-the-future-of-our-nation-is-not-for-sale-as-destiny-zone-faces-a-vote/"
+    },
+    {
+      "cat": "HOUSING",
+      "flag": "AG",
+      "country": "Antigua & Barbuda",
+      "head": "Antigua Seeks US$20 Million to Replace Wooden Homes",
+      "body": "Antigua and Barbuda's Prime Minister outlined a request for about US$20 million from the Fund for Responding to Loss and Damage, mostly to help low-income families replace wooden houses with concrete homes. No approval date has been set.",
+      "take": "If approved, the money would lift demand for concrete construction. Builders and block suppliers in Antigua are the likely winners.",
+      "src": "Jamaica Homes News, Dec 21",
+      "url": "https://news.jamaica-homes.com/2026/12/21/antigua-seeks-us20-million-climate-aid-replace-wooden-homes-concrete-jamaica/"
+    },
+    {
+      "cat": "HOUSING",
+      "flag": "JM",
+      "country": "Jamaica",
+      "head": "Jamaica Starts Paying ROOFS Grants Through Barita",
+      "body": "Jamaica's Ministry of Labour and Social Security is due to start paying ROOFS housing grants to households hit by Hurricane Melissa by December 23, through Barita's Bpay platform. Beneficiaries needing cash can collect at Paymaster locations.",
+      "take": "Grant money will flow into roof repairs over the holidays. Expect firm demand for roofing contractors and materials in hurricane-hit areas.",
+      "src": "Jamaica Observer, Dec 22",
+      "url": "https://www.jamaicaobserver.com/2026/12/22/mlss-barita-begin-roofs-grant-payments-december-23/"
+    }
+  ],
+  "caption": "CPI Wire | Wednesday, December 23 🌴\n\nSavills' 2026/27 Caribbean report puts Saint Lucia's average prime home values at $315 a square foot, one of the lowest in the region, while new-build prime stock averages $851. Barbados prime prices rose 19% in a year to $755.\n\nWhat it means for property: Saint Lucia is still a value market, but new builds carry a steep premium. Check comparable resales before you pay it.\n\nAlso: Southern Marinas buys Nassau's Hurricane Hole superyacht marina, Trinidad's mortgage benchmark rises to 3.75%, Bahamas mortgage approvals fall to 45.6%, Nevis weighs a private tax-free zone of up to 2,670 acres, Antigua seeks US$20 million to replace wooden homes, and Jamaica starts paying ROOFS hurricane grants.\n\nWire Number: $315, Saint Lucia's average prime value per square foot, against $755 in Barbados.\n\nSwipe through all 7 stories ➡️ Full edition + CPI Take on every story at the link in bio.\n\nFollow @caribbeanpropertyinvesting for every edition.\n\n#CaribbeanRealEstate #CPIWire #PropertyNews #CaribbeanInvesting #SaintLucia #Barbados #Bahamas #Trinidad #Nevis #Antigua #Jamaica\n"
+}
